@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AdEvent",
+  "type": "object",
+  "required": [
+    "event_id",
+    "event_type",
+    "event_time",
+    "source",
+    "campaign_id"
+  ],
+  "properties": {
+    "event_id": {"type": "string"},
+    "event_type": {"type": "string"},
+    "event_time": {"type": "string", "format": "date-time"},
+    "source": {"type": "string"},
+    "campaign_id": {"type": "string"},
+    "schema_version": {"type": "integer"}
+  }
+}
