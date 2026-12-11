@@ -1,2 +1,4 @@
 # Dependencies will be added as we implement each component.
 kafka-python
+psycopg[binary]
+pydantic
